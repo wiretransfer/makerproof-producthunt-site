@@ -1,0 +1,14 @@
+[
+  {
+    "name": "Focused maker launch",
+    "pattern": "Specific workflow, clear before/after, founder-led story, visible proof."
+  },
+  {
+    "name": "Team launch room",
+    "pattern": "Shared launch checklist, roles, assets, social plan, and launch-day schedule."
+  },
+  {
+    "name": "AI-assisted launch kit",
+    "pattern": "Runtime OpenAI generation with deterministic fallback for demos and local testing."
+  }
+]

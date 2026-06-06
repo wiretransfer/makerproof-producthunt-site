@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>MakerProof Product Hunt Site</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="brand">
+        <span class="brand-mark">U</span>
+        <div>
+          <p>UpvoteKit</p>
+          <strong>AI Launch Site</strong>
+        </div>
+      </div>
+      <div class="actions">
+        <select id="product-select" aria-label="Select product"></select>
+        <button id="generate-button" type="button">Generate Kit</button>
+        <button id="export-button" type="button">Export</button>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero-workspace">
+        <div class="launch-copy">
+          <p class="eyebrow">Product Hunt-friendly launch workspace</p>
+          <h1 id="product-name">MakerProof Product Hunt Site</h1>
+          <p id="tagline" class="tagline"></p>
+          <div class="cta-row">
+            <button id="primary-cta" type="button">Join Launch</button>
+            <span id="readiness-pill"></span>
+          </div>
+        </div>
+        <div class="launch-visual">
+          <canvas id="launch-canvas" width="760" height="430"></canvas>
+        </div>
+      </section>
+
+      <section id="metrics" class="metric-grid" aria-label="Launch metrics"></section>
+
+      <section class="workspace-grid">
+        <article class="panel launch-panel">
+          <div class="section-title">
+            <h2>Launch Kit</h2>
+            <span id="kit-source">Fallback ready</span>
+          </div>
+          <div id="launch-kit" class="stack"></div>
+        </article>
+
+        <article class="panel submission-panel">
+          <div class="section-title">
+            <h2>Product Hunt Submission</h2>
+            <span id="ph-status"></span>
+          </div>
+          <div id="ph-submission" class="submission-grid"></div>
+        </article>
+      </section>
+
+      <section class="workspace-grid">
+        <article class="panel">
+          <div class="section-title">
+            <h2>Readiness</h2>
+            <span id="readiness-score"></span>
+          </div>
+          <div id="dimension-grid" class="dimension-grid"></div>
+          <div id="blockers" class="stack"></div>
+        </article>
+      </section>
+
+      <section class="workspace-grid">
+        <article class="panel">
+          <div class="section-title">
+            <h2>Social Posts</h2>
+            <span id="social-count"></span>
+          </div>
+          <div id="social-posts" class="stack"></div>
+        </article>
+
+        <article class="panel">
+          <div class="section-title">
+            <h2>Assets & Schedule</h2>
+            <span id="asset-count"></span>
+          </div>
+          <div id="assets" class="checklist"></div>
+          <div id="schedule" class="stack"></div>
+        </article>
+      </section>
+
+      <section class="workspace-grid">
+        <form id="signal-form" class="panel form-panel">
+          <div class="section-title">
+            <h2>Add Launch Signal</h2>
+            <span id="signal-product"></span>
+          </div>
+          <label>
+            Signal
+            <input name="title" required placeholder="Founder video is missing">
+          </label>
+          <div class="form-row">
+            <label>
+              Type
+              <select name="type">
+                <option value="asset">Asset</option>
+                <option value="traction">Traction</option>
+                <option value="message">Message</option>
+                <option value="risk">Risk</option>
+              </select>
+            </label>
+            <label>
+              Severity
+              <input name="severity" type="number" min="1" max="5" value="3">
+            </label>
+          </div>
+          <button type="submit">Save Signal</button>
+        </form>
+
+        <article class="panel">
+          <div class="section-title">
+            <h2>Prompt Library</h2>
+            <span id="prompt-count"></span>
+          </div>
+          <div id="prompts" class="prompt-grid"></div>
+        </article>
+      </section>
+    </main>
+
+    <dialog id="export-dialog">
+      <form method="dialog">
+        <div class="dialog-header">
+          <h2>Launch Packet</h2>
+          <button value="close" type="submit">Close</button>
+        </div>
+        <textarea id="export-output" rows="18" readonly></textarea>
+      </form>
+    </dialog>
+
+    <script type="module" src="app.js"></script>
+  </body>
+</html>

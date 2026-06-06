@@ -1,0 +1,44 @@
+[
+  {
+    "id": "launch-page",
+    "group": "Launch",
+    "title": "Launch Page Copy",
+    "description": "Generate a clear product tagline, description, and CTA.",
+    "template": "Create Product Hunt-friendly launch page copy for {{product_name}}. Keep it specific, maker-led, and proof-driven."
+  },
+  {
+    "id": "maker-story",
+    "group": "Launch",
+    "title": "Maker Story",
+    "description": "Write the founder comment and maker narrative.",
+    "template": "Write a short maker story explaining why this product had to exist, who it helps, and what changed after building it."
+  },
+  {
+    "id": "social-pack",
+    "group": "Distribution",
+    "title": "Social Launch Pack",
+    "description": "Create launch-day posts for founder and team channels.",
+    "template": "Create launch-day posts for Twitter/X, LinkedIn, founder communities, and an email list."
+  },
+  {
+    "id": "objection-handling",
+    "group": "Messaging",
+    "title": "Objection Handling",
+    "description": "Prepare answers for skeptical launch readers.",
+    "template": "List likely objections and write short, honest responses grounded in product proof."
+  },
+  {
+    "id": "screenshot-plan",
+    "group": "Assets",
+    "title": "Screenshot Plan",
+    "description": "Plan the screenshots and demo moments needed for launch.",
+    "template": "Create a screenshot checklist that shows the product workflow, before/after state, proof, and CTA."
+  },
+  {
+    "id": "launch-review",
+    "group": "Quality",
+    "title": "Launch Readiness Review",
+    "description": "Review readiness risks and missing launch assets.",
+    "template": "Review this launch plan for readiness risks, missing proof, missing assets, unclear positioning, and launch-day operations."
+  }
+]

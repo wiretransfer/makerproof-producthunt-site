@@ -1,0 +1,140 @@
+[
+  {
+    "id": "signalstory",
+    "name": "SignalStory",
+    "tagline": "Turn customer evidence into launch copy makers can defend.",
+    "category": "Marketing",
+    "target_user": "solo founders preparing public launches",
+    "pain": "Customer calls, support notes, and sales objections are scattered when launch copy is due.",
+    "promise": "Cluster proof, sharpen the narrative, and ship a launch kit in one focused workspace.",
+    "launch_page_url": "https://signalstory.example.com",
+    "product_hunt_topics": ["Marketing", "Artificial Intelligence", "Writing"],
+    "download_links": ["https://signalstory.example.com/signup"],
+    "makers": ["@alexmaker", "@janefounder"],
+    "x_account": "https://x.com/signalstory",
+    "youtube_url": "https://www.youtube.com/watch?v=signalstory-demo",
+    "interactive_demo_url": "https://app.arcade.software/share/signalstory-demo",
+    "promo": "PHLAUNCH20",
+    "availability_status": "available",
+    "launch_date": "2026-07-15",
+    "cta": "Join the launch list",
+    "pricing": "Free beta, paid team workspace later",
+    "channels": ["Product Hunt", "founder newsletter", "maker communities", "LinkedIn"],
+    "metrics": {
+      "waitlist": 1180,
+      "beta_users": 144,
+      "weekly_active_users": 410,
+      "retention_rate": 0.38,
+      "revenue": 3200
+    },
+    "assets": {
+      "logo": true,
+      "screenshots": true,
+      "demo_video": true,
+      "founder_video": false,
+      "press_kit": true,
+      "pricing_page": false
+    },
+    "proof": [
+      {
+        "type": "testimonial",
+        "source": "beta founder",
+        "content": "SignalStory helped us turn 40 messy support notes into a launch narrative in one afternoon.",
+        "strength": 5
+      },
+      {
+        "type": "metric",
+        "source": "beta cohort",
+        "content": "71% of beta users exported launch copy within their first week.",
+        "strength": 4
+      }
+    ],
+    "signals": [
+      {
+        "id": "sig-founder-video",
+        "type": "asset",
+        "title": "Founder video is still missing",
+        "severity": 4,
+        "status": "open",
+        "customer_count": 0,
+        "tags": ["video", "assets"]
+      },
+      {
+        "id": "sig-positioning-specific",
+        "type": "message",
+        "title": "Beta users respond to the evidence-to-story promise",
+        "severity": 2,
+        "status": "closed",
+        "customer_count": 12,
+        "tags": ["positioning", "proof"]
+      }
+    ],
+    "launch_kit": null
+  },
+  {
+    "id": "clipdeck",
+    "name": "ClipDeck",
+    "tagline": "Make polished product demo clips from rough screen recordings.",
+    "category": "Video",
+    "target_user": "developer-tool teams launching new features",
+    "pain": "Teams have demos, but the recordings are too long and messy for launch channels.",
+    "promise": "Upload raw screen recordings and get launch-ready clips, captions, and thumbnails.",
+    "launch_page_url": "https://clipdeck.example.com",
+    "product_hunt_topics": ["Video", "Developer Tools", "Marketing"],
+    "download_links": ["https://clipdeck.example.com/early-access"],
+    "makers": ["@clipmaker"],
+    "x_account": "https://x.com/clipdeck",
+    "youtube_url": "https://www.youtube.com/watch?v=clipdeck-demo",
+    "interactive_demo_url": "https://app.storylane.io/share/clipdeck-demo",
+    "promo": "",
+    "availability_status": "beta",
+    "launch_date": "2026-08-06",
+    "cta": "Get early access",
+    "pricing": "Creator plan starts at $19/month",
+    "channels": ["Product Hunt", "YouTube Shorts", "LinkedIn", "Indie Hackers"],
+    "metrics": {
+      "waitlist": 540,
+      "beta_users": 68,
+      "weekly_active_users": 120,
+      "retention_rate": 0.29,
+      "revenue": 890
+    },
+    "assets": {
+      "logo": true,
+      "screenshots": false,
+      "demo_video": true,
+      "founder_video": false,
+      "press_kit": false,
+      "pricing_page": true
+    },
+    "proof": [
+      {
+        "type": "testimonial",
+        "source": "design partner",
+        "content": "Our feature demo went from six minutes to a tight 42-second launch clip.",
+        "strength": 4
+      }
+    ],
+    "signals": [
+      {
+        "id": "sig-screenshot-gap",
+        "type": "asset",
+        "title": "Screenshot gallery is not launch-ready",
+        "severity": 5,
+        "status": "open",
+        "customer_count": 0,
+        "tags": ["screenshots", "assets"]
+      },
+      {
+        "id": "sig-waitlist-gap",
+        "type": "traction",
+        "title": "Waitlist is below launch target",
+        "severity": 3,
+        "status": "open",
+        "customer_count": 0,
+        "tags": ["waitlist", "audience"]
+      }
+    ],
+    "launch_kit": null
+  }
+]
